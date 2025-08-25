@@ -1,0 +1,29 @@
+[project]
+name = "algebritz-backend"
+version = "0.1.0"
+description = "Agentic algebra question backend (FastAPI)"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi==0.111.0",
+  "uvicorn[standard]==0.30.0",
+  "pydantic==2.7.4",
+  "python-dotenv==1.0.1",
+  "openai>=1.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = [
+  "main",
+  "models",
+  "question_agent",
+  "hint_agent",
+  "difficulty_agent",
+  "solution_agent",
+]
+
+[project.scripts]
+algebritz-dev = "main:dev"
